@@ -1,0 +1,46 @@
+[
+ {
+  "day": "2026-12-29",
+  "picks": [
+   {
+    "match_id": "560719",
+    "match": "Tottenham – Brighton Hove",
+    "date": "2026-12-29T19:30:00+00:00",
+    "league": "Premier League",
+    "market": "goals",
+    "side": "under",
+    "line": 3.5,
+    "label": "Moins de 3.5 buts",
+    "prob": 0.8512537329194573,
+    "edge": 0.16890079174298667,
+    "result": null
+   },
+   {
+    "match_id": "560716",
+    "match": "Hull City – Leeds United",
+    "date": "2026-12-29T19:30:00+00:00",
+    "league": "Premier League",
+    "market": "goals",
+    "side": "under",
+    "line": 3.5,
+    "label": "Moins de 3.5 buts",
+    "prob": 0.8293847219164955,
+    "edge": 0.14703178074002488,
+    "result": null
+   },
+   {
+    "match_id": "560720",
+    "match": "Everton – Man City",
+    "date": "2026-12-29T20:15:00+00:00",
+    "league": "Premier League",
+    "market": "corners",
+    "side": "over",
+    "line": 8.5,
+    "label": "Plus de 8.5 corners",
+    "prob": 0.7775344939086982,
+    "edge": 0.14812272920281588,
+    "result": null
+   }
+  ]
+ }
+]
