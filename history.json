@@ -13,7 +13,7 @@
     "label": "Moins de 3.5 buts",
     "prob": 0.8512537329194573,
     "edge": 0.16890079174298667,
-    "result": null
+    "result": true
    },
    {
     "match_id": "560716",
@@ -26,7 +26,7 @@
     "label": "Moins de 3.5 buts",
     "prob": 0.8293847219164955,
     "edge": 0.14703178074002488,
-    "result": null
+    "result": false
    },
    {
     "match_id": "560720",
@@ -39,6 +39,76 @@
     "label": "Plus de 8.5 corners",
     "prob": 0.7775344939086982,
     "edge": 0.14812272920281588,
+    "result": null
+   }
+  ]
+ },
+ {
+  "day": "2026-12-30",
+  "picks": [
+   {
+    "match_id": "560713",
+    "match": "Coventry City – Brentford",
+    "date": "2026-12-30T19:30:00+00:00",
+    "league": "Premier League",
+    "market": "cards",
+    "side": "under",
+    "line": 4.5,
+    "label": "Moins de 4.5 cartons",
+    "prob": 0.7954758401508083,
+    "edge": 0.24841701662139648,
+    "result": null
+   },
+   {
+    "match_id": "560714",
+    "match": "Aston Villa – Liverpool",
+    "date": "2026-12-30T20:15:00+00:00",
+    "league": "Premier League",
+    "market": "cards",
+    "side": "over",
+    "line": 3.5,
+    "label": "Plus de 3.5 cartons",
+    "prob": 0.8117266640058781,
+    "edge": 0.18819725224117223,
+    "result": null
+   },
+   {
+    "match_id": "560715",
+    "match": "Newcastle – Nottingham",
+    "date": "2026-12-30T19:30:00+00:00",
+    "league": "Premier League",
+    "market": "sot",
+    "side": "under",
+    "line": 9.5,
+    "label": "Moins de 9.5 tirs cadrés",
+    "prob": 0.7531656199268031,
+    "edge": 0.17081267875033257,
+    "result": null
+   },
+   {
+    "match_id": "560718",
+    "match": "Ipswich Town – Chelsea",
+    "date": "2026-12-30T20:15:00+00:00",
+    "league": "Premier League",
+    "market": "cards",
+    "side": "over",
+    "line": 3.5,
+    "label": "Plus de 3.5 cartons",
+    "prob": 0.7743689661738935,
+    "edge": 0.15083955440918762,
+    "result": null
+   },
+   {
+    "match_id": "560721",
+    "match": "Crystal Palace – Bournemouth",
+    "date": "2026-12-30T19:30:00+00:00",
+    "league": "Premier League",
+    "market": "sot",
+    "side": "over",
+    "line": 7.5,
+    "label": "Plus de 7.5 tirs cadrés",
+    "prob": 0.7380610351654784,
+    "edge": 0.08511985869489014,
     "result": null
    }
   ]
