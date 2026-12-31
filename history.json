@@ -112,5 +112,23 @@
     "result": null
    }
   ]
+ },
+ {
+  "day": "2027-01-01",
+  "picks": [
+   {
+    "match_id": "560724",
+    "match": "Leeds United – Everton",
+    "date": "2027-01-01T20:00:00+00:00",
+    "league": "Premier League",
+    "market": "goals",
+    "side": "under",
+    "line": 3.5,
+    "label": "Moins de 3.5 buts",
+    "prob": 0.7594100157125174,
+    "edge": 0.08718779349029515,
+    "result": null
+   }
+  ]
  }
 ]
