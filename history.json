@@ -127,6 +127,76 @@
     "label": "Moins de 3.5 buts",
     "prob": 0.7594100157125174,
     "edge": 0.08718779349029515,
+    "result": false
+   }
+  ]
+ },
+ {
+  "day": "2027-01-02",
+  "picks": [
+   {
+    "match_id": "558471",
+    "match": "Roma – Frosinone",
+    "date": "2027-01-02T17:00:00+00:00",
+    "league": "Serie A",
+    "market": "sot",
+    "side": "over",
+    "line": 9.5,
+    "label": "Plus de 9.5 tirs cadrés",
+    "prob": 0.8344586523664627,
+    "edge": 0.3157086523664626,
+    "result": null
+   },
+   {
+    "match_id": "558475",
+    "match": "Monza – Milan",
+    "date": "2027-01-02T19:45:00+00:00",
+    "league": "Serie A",
+    "market": "corners",
+    "side": "under",
+    "line": 10.5,
+    "label": "Moins de 10.5 corners",
+    "prob": 0.833764081256531,
+    "edge": 0.25876408125653105,
+    "result": null
+   },
+   {
+    "match_id": "558478",
+    "match": "Fiorentina – Lazio",
+    "date": "2027-01-02T14:00:00+00:00",
+    "league": "Serie A",
+    "market": "cards",
+    "side": "over",
+    "line": 3.5,
+    "label": "Plus de 3.5 cartons",
+    "prob": 0.7220869064328027,
+    "edge": 0.2908369064328027,
+    "result": null
+   },
+   {
+    "match_id": "560727",
+    "match": "Liverpool – Coventry City",
+    "date": "2027-01-02T15:00:00+00:00",
+    "league": "Premier League",
+    "market": "sot",
+    "side": "over",
+    "line": 7.5,
+    "label": "Plus de 7.5 tirs cadrés",
+    "prob": 0.8339499693175167,
+    "edge": 0.1783944137619612,
+    "result": null
+   },
+   {
+    "match_id": "558473",
+    "match": "Cagliari – Genoa",
+    "date": "2027-01-02T11:30:00+00:00",
+    "league": "Serie A",
+    "market": "goals",
+    "side": "under",
+    "line": 3.5,
+    "label": "Moins de 3.5 buts",
+    "prob": 0.8265005786496042,
+    "edge": 0.1577505786496043,
     "result": null
    }
   ]
